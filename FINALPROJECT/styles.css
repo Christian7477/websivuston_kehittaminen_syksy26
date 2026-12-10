@@ -1,0 +1,187 @@
+   .Home-page h1 {
+      color: rgb(252, 252, 252);
+    }
+    .Home-page h1 {
+    font-size: 100pt;
+}
+    body.Home-page {
+    background-image: url("image/DDB6C245-4709-4540-9168-792BAD8A7FBF.jpeg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/*tällä kooodilla sain koko sivun kokoisen taustakuvan kuvastani 
+W3Schools. CSS background-attachment Property.
+https://www.w3schools.com/cssref/pr_background-attachment.php */
+
+
+
+.Collection-page h1 {
+      color: rgb(250, 3, 205);
+    }
+    .Collection-page h1 {
+    font-size: 30pt;
+}
+    /*otsikon väri ja koko*/
+ body.Collection-page {
+      background-color: rgb(6, 127, 149);
+    }
+   
+    
+
+/* Nollaa kaikkien elementtien oletusmarginaalit ja sisätyhjennykset 
+sekä määrittää sivun oletusfontin ja elementtien mittojen laskentatavan. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Määrittää sivun vähimmäiskorkeuden, taustavärin ja sisällön ympärille tulevan tilan.
+ Korjasin taustaväriin vaikuttaneen CSS-säännön, jotta sivun tausta näkyy aikaisemmin 
+ määritellyllä värillä */
+
+body.Collection-page {
+    min-height: 100vh;
+    background-color: rgb(6, 127, 149);
+    display: block;
+    padding: 20px;
+}
+
+/* Määrittää kaikkien kenkäkorttien yhteisen säiliön ja järjestää kortit Flexboxin 
+avulla keskelle sivua. */
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* Määrittää yksittäisen kenkäkortin koon, valkoisen taustan, pyöristetyt kulmat ja varjon.
+ Transition tekee kortin tyylimuutoksista pehmeitä. */
+
+.card {
+    width: 320px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+    transition: .4s ease;
+}
+
+/* Suurentaa kenkäkorttia hieman kun hiiri viedään sen päälle. 
+Tämä luo kortille hover efektin. */
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* Määrittää kenkäkuvan ympärillä olevan alueen koon, taustavärin ja pyöristetyt kulmat. */
+
+.card .card-image {
+    width: 100%;
+    height: 220px;
+    padding: 10px;
+    text-align: center;
+    background: #f4f7f8;
+    border-radius: 12px;
+}
+
+/* Määrittää kuvan koon ja sovittaa sen kuva alueelle säilyttäen kuvan mittasuhteet.
+ Korjasin kuvan leveyden 280 prosentista 100 prosenttiin jotta se toimii omaan tarpeeseeni. */
+.card .card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: .4s ease;
+}
+
+/* Lisää kenkäkuvaan hover efektin jossa kuva suurenee hieman, 
+kiertyy ja liikkuu ylöspäin kun hiiri viedään kortin päälle. */
+.card:hover .card-image img {
+    transform: scale(1.02) rotate(-3deg) translateY(-5px);
+}
+
+/* Määrittää kortin tekstisisällön alueen ja lisää tyhjää tilaa kuvan ja tekstin väliin. */
+
+.card-content {
+    padding-top: 15px;
+}
+
+/* Määrittää kenkäkortin otsikon fonttikoon ja lisää otsikon alapuolelle tyhjää tilaa. */
+.card-content h2 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+/* Määrittää kenkäkorttien esittelytekstin ulkoasun kuten fonttikoon, 
+rivivälin ja tekstin värin. */
+.card-content p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+}
+
+/* Mukauttaa kenkäkorttien asettelun pienille näytöille niin että kortit asettuvat
+ allekkain ja keskelle. Korjasin mobiilinäkymän jotta sivu toimii paremmin myös puhelimella. */
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+
+      /*https://www.youtube.com/watch?v=EtToZN2nng8*/
+
+   .Aboutme-page h1 {
+      color: rgb(250, 3, 205);
+    }
+    .Aboutme-page h1 {
+    font-size: 80pt;
+}
+    
+ body.Aboutme-page {
+      background-color: rgb(6, 127, 149);
+    }
+
+    .Aboutme-page p {
+      color: rgb(244, 248, 2);
+    }
+    .Aboutme-page p {
+    font-size: 20pt;
+}
+
+.Sneakercare-page h1 {
+      color: rgb(250, 3, 205);
+    }
+    .Sneakercare-page h1 {
+    font-size: 80pt;
+}
+    
+ body.Sneakercare-page {
+      background-color: rgb(6, 127, 149);
+    }
+
+    .Sneakercare-page p {
+      color: rgb(244, 248, 2);
+    }
+    .Sneakercare-page p {
+    font-size: 20pt;
+}
+
+.Sneakercare-page h2 {
+      color: rgb(24, 23, 24);
+    }
+    .Sneakercare-page h2 {
+    font-size: 15pt;
+}
