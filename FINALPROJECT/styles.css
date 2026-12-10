@@ -4,6 +4,13 @@
     .Home-page h1 {
     font-size: 100pt;
 }
+.Home-page p {
+      color: rgb(241, 5, 5);
+    }
+    .Home-page p {
+    font-size: 30pt;
+}
+
     body.Home-page {
     background-image: url("image/DDB6C245-4709-4540-9168-792BAD8A7FBF.jpeg");
     background-size: cover;
